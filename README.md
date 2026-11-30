@@ -10,4 +10,4 @@ Activité Cisco Packet Tracer axée sur la navigation entre les vues **Logical**
 3. Passer l'assistant de configuration initiale (`no`) pour accéder à l'invite IOS.
 4. Configurer le nom d'hôte demandé (`Edge_Router_Backup`) en mode configuration globale.
 
-<img width="2281" height="999" alt="image" src="https://github.com/user-attachments/assets/210d1513-d0e2-4db5-84fe-1282724bc5e2" />
+<img width="2554" height="1395" alt="Capture d&#39;écran 2026-11-30 103454" src="https://github.com/user-attachments/assets/9a19d0aa-70ea-4705-a72a-7370eb10cbe5" />
