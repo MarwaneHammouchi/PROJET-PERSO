@@ -9,3 +9,4 @@ Activité Cisco Packet Tracer axée sur la navigation entre les vues **Logical**
 2. Ouvrir **Desktop > Terminal** sur `Laptop_1` et valider les paramètres série par défaut.
 3. Passer l'assistant de configuration initiale (`no`) pour accéder à l'invite IOS.
 4. Configurer le nom d'hôte demandé (`Edge_Router_Backup`) en mode configuration globale.
+![Uploading image.png…]()
